@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/Button";
+import GrowthChart from "@/components/graphics/growth-chart";
 
 export function HeroSection() {
   return (
@@ -62,6 +63,11 @@ export function HeroSection() {
               )
             )}
           </div>
+        </div>
+
+        {/* Growth Chart */}
+        <div className="absolute top-[49%] right-0 transform -translate-y-1/2 translate-x-10 w-1/2 hidden lg:block">
+          <GrowthChart />
         </div>
       </div>
     </section>
